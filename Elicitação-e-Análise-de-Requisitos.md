@@ -11,6 +11,8 @@
 
 ## Vinicius Oliveira Piccazzio - RA: 10419471
 
+## Murillo cardoso Ferreira - RA: 10418082
+
 ## São Paulo
 ### 01/2025
 
