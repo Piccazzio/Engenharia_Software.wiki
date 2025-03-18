@@ -1,7 +1,10 @@
 # Plataforma para aluguel de embarcações
 
+---
 
 ## Engenharia de Software - 05P
+
+---
 
 * ### Carlos Eduardo Hayashi - RA: 10419790
 
@@ -13,9 +16,13 @@
 
 ## São Paulo - 01/2025
 
+---
+
 ## 1 Objetivo 
 
 Desenvolver uma plataforma digital que conecte proprietários de embarcações (barcos, iates, lanchas e jet skis) a pessoas interessadas em alugá-los. O sistema garantirá um processo seguro, eficiente e padronizado, eliminando as dificuldades atuais do mercado e trazendo mais transparência para as transações.
+
+---
 
 ## 1.1 Necessidades e Problemas de Negócio
 
@@ -28,6 +35,8 @@ O mercado de aluguel de embarcações é descentralizado e pouco estruturado, op
 
 A falta de um sistema especializado dificulta tanto para os locatários, que enfrentam um processo burocrático e arriscado, quanto para os proprietários, que têm poucas garantias e visibilidade.
 
+---
+
 ## 1.2 Visão atual do Negócio (As Is)
 
 Atualmente, alugar uma embarcação envolve:
@@ -39,6 +48,8 @@ Atualmente, alugar uma embarcação envolve:
 
 Esse modelo é ineficiente e inseguro, limitando o crescimento do setor.
 
+---
+
 ## 2 Contexto de Negócio e Processos
 
 ### Contexto de Negócio
@@ -46,6 +57,8 @@ Esse modelo é ineficiente e inseguro, limitando o crescimento do setor.
 O setor náutico vem ganhando destaque como uma alternativa de lazer e turismo, impulsionado pelo interesse crescente em experiências ao ar livre. No entanto, a falta de digitalização no mercado de aluguel de embarcações dificulta o acesso a esse serviço, restringindo a oferta e afastando potenciais clientes.
 
 Ao trazer um modelo inovador, a plataforma permitirá que os proprietários rentabilizem melhor seus ativos e que os locatários encontrem opções com mais facilidade, fortalecendo o mercado e promovendo um novo padrão de serviço no setor.
+
+---
 
 ### Processos
 
@@ -72,6 +85,8 @@ Uso da Embarcação e Pós-Locação
 * Avaliação e feedback: Após a finalização da locação, ambas as partes podem avaliar a experiência, contribuindo para a reputação do usuário e do proprietário dentro da plataforma.
 * Repasse do pagamento: O proprietário recebe o valor do aluguel, descontadas as taxas da plataforma e eventuais custos adicionais, como seguros opcionais ou taxas por danos.
 
+---
+
 ## 2.1 Modelo de Negócio proposto (To Be)
 
 A plataforma resolverá essas questões ao estruturar um sistema de aluguel intuitivo e confiável. O usuário poderá:
@@ -82,3 +97,4 @@ A plataforma resolverá essas questões ao estruturar um sistema de aluguel intu
 * Efetuar pagamentos seguros via sistema integrado.
 * Contar com suporte e mediação em caso de problemas.
 
+---
