@@ -4,8 +4,6 @@
 
 ## Engenharia de Software - 05P
 
----
-
 * ### Carlos Eduardo Hayashi - RA: 10419790
 
 * ### Edson Luiz Cardoso Ohira - RA: 10419663
