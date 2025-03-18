@@ -82,6 +82,3 @@ A plataforma resolverá essas questões ao estruturar um sistema de aluguel intu
 * Efetuar pagamentos seguros via sistema integrado.
 * Contar com suporte e mediação em caso de problemas.
 
-Recursos adicionais, como avaliações de usuários, seguros opcionais e parcerias com empresas náuticas, tornarão o serviço ainda mais robusto.
-
-Essa solução profissionalizará o mercado, trazendo benefícios para locatários e proprietários, além de impulsionar o setor náutico com mais segurança e praticidade.
