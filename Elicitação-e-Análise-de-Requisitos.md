@@ -1,20 +1,3 @@
-# Plataforma para aluguel de embarcações
-
----
-
-## Engenharia de Software - 05P
-
-* ### Carlos Eduardo Hayashi - RA: 10419790
-
-* ### Edson Luiz Cardoso Ohira - RA: 10419663
-
-* ### Murillo Cardoso Ferreira - RA: 10418082
-
-* ### Vinicius Oliveira Piccazzio - RA: 10419471
-
-## São Paulo - 01/2025
-
----
 <details>
 <summary><h2>1 Objetivo</h2></summary>
 
@@ -103,5 +86,11 @@ A plataforma resolverá essas questões ao estruturar um sistema de aluguel intu
 * Contar com suporte e mediação em caso de problemas.
 
 ---
+</details>
+
+<details>
+<summary><h3>2.2 Diagrama de Classes de Domínio</h3></summary>
+<img width="624" alt="image" src="https://github.com/user-attachments/assets/c3590a9e-91d7-4d01-844b-a04f54ccd591" />
+
 </details>
 </details>
