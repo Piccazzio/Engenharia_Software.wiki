@@ -2,6 +2,14 @@
 
 ---
 
+### Contexto de Negócio
+
+O setor náutico vem ganhando destaque como uma alternativa de lazer e turismo, impulsionado pelo interesse crescente em experiências ao ar livre. No entanto, a falta de digitalização no mercado de aluguel de embarcações dificulta o acesso a esse serviço, restringindo a oferta e afastando potenciais clientes.
+
+Ao trazer um modelo inovador, a plataforma permitirá que os proprietários rentabilizem melhor seus ativos e que os locatários encontrem opções com mais facilidade, fortalecendo o mercado e promovendo um novo padrão de serviço no setor.
+
+---
+
 ### Processos
 
 Cadastro e Gerenciamento de Embarcações
