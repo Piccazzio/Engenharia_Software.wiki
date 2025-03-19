@@ -15,14 +15,15 @@
 ## São Paulo - 01/2025
 
 ---
-
-## 1 Objetivo 
+<details>
+<summary><h2>1 Objetivo</h2></summary>
 
 Desenvolver uma plataforma digital que conecte proprietários de embarcações (barcos, iates, lanchas e jet skis) a pessoas interessadas em alugá-los. O sistema garantirá um processo seguro, eficiente e padronizado, eliminando as dificuldades atuais do mercado e trazendo mais transparência para as transações.
 
 ---
 
-## 1.1 Necessidades e Problemas de Negócio
+<details>
+<summary><h3>1.1 Necessidades e Problemas de Negócio</h3></summary>
 
 O mercado de aluguel de embarcações é descentralizado e pouco estruturado, operando via redes sociais e sites genéricos. Isso gera problemas como:
 
@@ -34,8 +35,10 @@ O mercado de aluguel de embarcações é descentralizado e pouco estruturado, op
 A falta de um sistema especializado dificulta tanto para os locatários, que enfrentam um processo burocrático e arriscado, quanto para os proprietários, que têm poucas garantias e visibilidade.
 
 ---
+</details>
 
-## 1.2 Visão atual do Negócio (As Is)
+<details>
+<summary><h3>1.2 Visão atual do Negócio (As Is)</h3></summary>
 
 Atualmente, alugar uma embarcação envolve:
 
@@ -47,8 +50,12 @@ Atualmente, alugar uma embarcação envolve:
 Esse modelo é ineficiente e inseguro, limitando o crescimento do setor.
 
 ---
+</details>
 
-## 2 Contexto de Negócio e Processos
+</details>
+
+<details>
+<summary><h2>2 Contexto de Negócio e Processos</h2></summary>
 
 ### Contexto de Negócio
 
@@ -84,8 +91,8 @@ Uso da Embarcação e Pós-Locação
 * Repasse do pagamento: O proprietário recebe o valor do aluguel, descontadas as taxas da plataforma e eventuais custos adicionais, como seguros opcionais ou taxas por danos.
 
 ---
-
-## 2.1 Modelo de Negócio proposto (To Be)
+<details>
+<summary><h3>2.1 Modelo de Negócio proposto (To Be)</h3></summary>
 
 A plataforma resolverá essas questões ao estruturar um sistema de aluguel intuitivo e confiável. O usuário poderá:
 
@@ -96,3 +103,5 @@ A plataforma resolverá essas questões ao estruturar um sistema de aluguel intu
 * Contar com suporte e mediação em caso de problemas.
 
 ---
+</details>
+</details>
