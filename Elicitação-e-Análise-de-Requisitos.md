@@ -38,6 +38,5 @@ Esse modelo é ineficiente e inseguro, limitando o crescimento do setor.
 </details>
 
 <details>
-<summary><h2>2 Contexto de Negócio e Processos</h2></summary>
 
 ---
