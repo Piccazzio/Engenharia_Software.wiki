@@ -37,6 +37,4 @@ Esse modelo é ineficiente e inseguro, limitando o crescimento do setor.
 
 </details>
 
-<details>
-
 ---
