@@ -32,6 +32,10 @@ Atualmente, alugar uma embarcação envolve:
 
 Esse modelo é ineficiente e inseguro, limitando o crescimento do setor.
 
+
+<img width="515" alt="image" src="https://github.com/user-attachments/assets/85ef1d9e-4781-4eb9-8ad1-f4ccdf816cbe" />
+
+
 ---
 </details>
 
