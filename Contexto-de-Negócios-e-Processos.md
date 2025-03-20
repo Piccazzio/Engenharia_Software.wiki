@@ -2,7 +2,7 @@
 
 ---
 
-### Contexto de Negócio
+### 2. Contexto de Negócio
 
 O setor náutico vem ganhando destaque como uma alternativa de lazer e turismo, impulsionado pelo interesse crescente em experiências ao ar livre. No entanto, a falta de digitalização no mercado de aluguel de embarcações dificulta o acesso a esse serviço, restringindo a oferta e afastando potenciais clientes.
 
