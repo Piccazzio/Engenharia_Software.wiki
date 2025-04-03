@@ -55,7 +55,7 @@ A plataforma resolverá essas questões ao estruturar um sistema de aluguel intu
 
 <details>
 <summary><h3>2.2 Diagrama de Classes de Domínio</h3></summary>
-<img width="624" alt="image" src="https://github.com/user-attachments/assets/c3590a9e-91d7-4d01-844b-a04f54ccd591" />
+<img width="623" alt="image" src="https://github.com/user-attachments/assets/cc16956a-7d74-4621-b98b-deca1c5f02ab" />
 
 </details>
 </details>
