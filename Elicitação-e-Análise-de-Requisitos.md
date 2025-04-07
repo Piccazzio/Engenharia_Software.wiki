@@ -1,10 +1,10 @@
-<summary># 1. Objetivo</summary>
+<summary><h1>1. Objetivo</h1></summary>
 
 Desenvolver uma plataforma digital que conecte proprietários de embarcações (barcos, iates, lanchas e jet skis) a pessoas interessadas em alugá-las. O sistema garantirá um processo seguro, eficiente e padronizado, eliminando as dificuldades atuais do mercado e trazendo mais transparência para as transações.
 
 ---
 
-<summary>## 1.1 Necessidades e Problemas de Negócio</summary>
+<summary><h2>1.1 Necessidades e Problemas de Negócio</h2></summary>
 
 Atualmente, o mercado de aluguel de embarcações é:
 
@@ -17,7 +17,7 @@ Esses fatores dificultam a experiência tanto para locatários quanto para propr
 
 ---
 
-<summary>## 1.2 Visão Atual do Negócio (As Is)</summary>
+<summary><h2>1.2 Visão Atual do Negócio (As Is)</h2></summary>
 
 Hoje, o processo de aluguel funciona da seguinte forma:
 
