@@ -1,44 +1,37 @@
-<details>
-<summary><h2>1 Objetivo</h2></summary>
+<summary># 1. Objetivo</summary>
 
-Desenvolver uma plataforma digital que conecte proprietários de embarcações (barcos, iates, lanchas e jet skis) a pessoas interessadas em alugá-los. O sistema garantirá um processo seguro, eficiente e padronizado, eliminando as dificuldades atuais do mercado e trazendo mais transparência para as transações.
+Desenvolver uma plataforma digital que conecte proprietários de embarcações (barcos, iates, lanchas e jet skis) a pessoas interessadas em alugá-las. O sistema garantirá um processo seguro, eficiente e padronizado, eliminando as dificuldades atuais do mercado e trazendo mais transparência para as transações.
+
+---
+
+<summary>## 1.1 Necessidades e Problemas de Negócio</summary>
+
+Atualmente, o mercado de aluguel de embarcações é:
+
+- **Descentralizado e pouco estruturado**, operando em redes sociais e sites genéricos.
+- **Sem padronização** de preços e informações das embarcações.
+- **Inseguro**, com negociações diretas e informais.
+- **Sem suporte técnico ou avaliações confiáveis.**
+
+Esses fatores dificultam a experiência tanto para locatários quanto para proprietários, gerando riscos e ineficiências no processo.
 
 ---
 
-<details>
-<summary><h3>1.1 Necessidades e Problemas de Negócio</h3></summary>
+<summary>## 1.2 Visão Atual do Negócio (As Is)</summary>
 
-O mercado de aluguel de embarcações é descentralizado e pouco estruturado, operando via redes sociais e sites genéricos. Isso gera problemas como:
+Hoje, o processo de aluguel funciona da seguinte forma:
 
-* Falta de padronização nos preços e informações.
-* Dificuldade na busca por opções próximas.
-* Insegurança nas negociações e pagamentos.
-* Ausência de avaliações e suporte confiável.
+1. O cliente busca embarcações em redes sociais, OLX ou sites genéricos.
+2. Negocia informalmente com o proprietário.
+3. Realiza o pagamento por fora, geralmente via transferência direta ou PIX.
+4. Não há garantias, suporte nem avaliação de experiências anteriores.
 
-A falta de um sistema especializado dificulta tanto para os locatários, que enfrentam um processo burocrático e arriscado, quanto para os proprietários, que têm poucas garantias e visibilidade.
-
----
-</details>
-
-<details>
-<summary><h3>1.2 Visão atual do Negócio (As Is)</h3></summary>
-
-Atualmente, alugar uma embarcação envolve:
-
-* Buscar anúncios dispersos em redes sociais e sites de classificados.
-* Negociar diretamente com proprietários, sem padrões definidos.
-* Realizar pagamentos informais, sem garantias.
-* Lidar com a falta de suporte caso ocorram problemas na locação.
-
-Esse modelo é ineficiente e inseguro, limitando o crescimento do setor.
+Esse modelo é ineficiente, inseguro e dificulta a escalabilidade do mercado.
 
 
 ![image](https://github.com/user-attachments/assets/79634119-b284-4744-b647-409f93462c7e)
 
 
 ---
-</details>
-
-</details>
 
 ---
