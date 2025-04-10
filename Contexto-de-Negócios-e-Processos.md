@@ -36,7 +36,6 @@ Uso da Embarcação e Pós-Locação
 * Repasse do pagamento: O proprietário recebe o valor do aluguel, descontadas as taxas da plataforma e eventuais custos adicionais, como seguros opcionais ou taxas por danos.
 
 ---
-<details>
 <summary><h3>2.1 Modelo de Negócio proposto (To Be)</h3></summary>
 
 A plataforma resolverá essas questões ao estruturar um sistema de aluguel intuitivo e confiável. O usuário poderá:
@@ -51,11 +50,8 @@ A plataforma resolverá essas questões ao estruturar um sistema de aluguel intu
 
 
 ---
-</details>
 
-<details>
 <summary><h3>2.2 Diagrama de Classes de Domínio</h3></summary>
 <img width="623" alt="image" src="https://github.com/user-attachments/assets/cc16956a-7d74-4621-b98b-deca1c5f02ab" />
 
-</details>
 </details>
