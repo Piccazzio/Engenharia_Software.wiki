@@ -1,8 +1,128 @@
-### 3. Casos de Uso e Requisitos
+## 3. Casos de Uso e Requisitos
 
-<summary><h3>3.1 Diagrama de Casos de Uso</h3></summary>
+### 3.1 Diagrama de Casos de Uso
 
 ![image](https://github.com/user-attachments/assets/43566992-82d5-49e0-9081-480a1822b178)
 
+### 3.2 Especificação do Cenário de Caso de Uso
 
+<summary><h3>AFILIAR-SE (LOCATÁRIO)</h3></summary>
+
+| **Ator**         | Locatário |
+|------------------|-----------|
+| **Pré-condições**| O usuário acessa a plataforma e ainda não possui uma conta. |
+| **Fluxo básico** | 1. O usuário acessa a página de cadastro. <br> 2. Informa dados pessoais, e-mail e cria uma senha. <br> 3. Seleciona a opção "Quero alugar embarcações (Locatário)". <br> 4. Aceita os termos de uso. <br> 5. Clica em “Cadastrar”. <br> 6. O sistema valida os dados e cria a conta. <br> 7. O sistema redireciona o locatário para a tela inicial da plataforma. |
+| **Fluxo alternativo 1 – E-mail já cadastrado** | 3a. O sistema identifica que o e-mail informado já existe. <br> 4a. Exibe mensagem de erro e solicita outro e-mail. |
+| **Fluxo alternativo 2 – Dados inválidos** | 3b. O usuário deixa campos obrigatórios em branco ou insere dados inválidos. <br> 4b. O sistema exibe mensagens de validação. |
+| **Pós-condições** | Conta de locatário criada e usuário autenticado, com acesso liberado à busca e reserva de embarcações. |
+                                                                                                                       
+<summary><h3>AFILIAR-SE (LOCADOR)</h3></summary>
+
+| **Ator**         | Locador |
+|------------------|---------|
+| **Pré-condições**| O usuário acessa a plataforma e ainda não possui uma conta. |
+| **Fluxo básico** | 1. O usuário acessa a página de cadastro. <br> 2. Informa dados pessoais, e-mail e cria uma senha. <br> 3. Seleciona a opção "Quero anunciar embarcações (Locador)". <br> 4. Aceita os termos de uso. <br> 5. Clica em “Cadastrar”. <br> 6. O sistema valida os dados e cria a conta. <br> 7. O sistema redireciona o usuário para a etapa de verificação de perfil: <br>&nbsp;&nbsp;&nbsp;&nbsp;• Upload de documentos pessoais e de posse da embarcação. <br>&nbsp;&nbsp;&nbsp;&nbsp;• Informações bancárias para recebimento de pagamentos. <br> 8. O sistema envia os dados para análise da equipe de validação. <br> 9. O locador é informado de que o perfil está “em análise”. |
+| **Fluxo alternativo 1 – E-mail já cadastrado** | 3a. O sistema identifica que o e-mail informado já existe. <br> 4a. Exibe mensagem de erro e solicita outro e-mail. |
+| **Fluxo alternativo 2 – Dados inválidos** | 3b. O usuário deixa campos obrigatórios em branco ou insere dados inválidos. <br> 4b. O sistema exibe mensagens de validação. |
+| **Fluxo alternativo 3 – Documentos recusados** | 8a. Os documentos enviados não são aprovados. <br> 9a. O sistema notifica o locador para reenviar documentos válidos. |
+| **Pós-condições** | Conta de locador criada, com o status “em análise” até aprovação da verificação. Após aprovação, o locador pode cadastrar e publicar embarcações. |
+
+<summary><h3>AVALIAR (LOCATARIO)</h3></summary>
+
+| **Ator**         | Locatário |
+|------------------|-----------|
+| **Pré-condições**| A reserva foi concluída com sucesso (check-out realizado). |
+| **Fluxo básico** | 1. O locatário acessa a seção de avaliações. <br> 2. Visualiza a lista de reservas finalizadas. <br> 3. Escolhe a reserva que deseja avaliar. <br> 4. Atribui uma nota ao locador e à embarcação. <br> 5. Escreve um comentário sobre a experiência. <br> 6. Clica em “Enviar Avaliação”. <br> 7. O sistema salva a avaliação e a exibe no perfil do locador e/ou da embarcação. |
+| **Fluxo alternativo 1 – Reserva ainda não concluída** | 3a. O sistema detecta que a reserva ainda não foi encerrada. <br> 3b. Exibe a mensagem: “A avaliação só pode ser feita após o check-out.” |
+| **Pós-condições** | Avaliação registrada e visível no perfil do locador e/ou embarcação avaliada. |
+
+<summary><h3>AVALIAR (LOCADOR)</h3></summary>
+
+| **Ator**         | Locador |
+|------------------|---------|
+| **Pré-condições**| A reserva foi concluída com sucesso (check-out realizado). |
+| **Fluxo básico** | 1. O locador acessa a seção de avaliações. <br> 2. Visualiza a lista de reservas finalizadas. <br> 3. Escolhe a reserva que deseja avaliar. <br> 4. Atribui uma nota ao locatário. <br> 5. Escreve um comentário sobre o comportamento do locatário durante a locação (ex: pontualidade, cuidado com a embarcação, comunicação). <br> 6. Clica em “Enviar Avaliação”. <br> 7. O sistema salva a avaliação e a exibe no perfil do locatário. |
+| **Fluxo alternativo 1 – Reserva ainda não concluída** | 3a. O sistema detecta que a reserva ainda está em andamento. <br> 3b. Exibe a mensagem: “A avaliação só pode ser feita após o check-out.” |
+| **Pós-condições** | Avaliação registrada e visível no perfil do locatário avaliado. |
+
+<summary><h3>RESERVAR</h3></summary>
+
+| **Atores**       | Locatário, Instituição Financeira |
+|------------------|------------------------------------|
+| **Pré-condições**| O locatário está logado e a embarcação está disponível nas datas selecionadas. |
+| **Fluxo básico** | 1. O locatário seleciona a embarcação desejada e define as datas. <br> 2. Clica em “Reservar”. <br> 3. O sistema calcula o valor e exibe as condições de pagamento. <br> 4. O locatário escolhe a forma de pagamento. <br> 5. O sistema redireciona para o gateway de pagamento. <br> 6. O pagamento é processado. <br> 7. O sistema confirma a reserva. |
+| **Fluxo alternativo 1 – Pagamento recusado** | 6a. O sistema exibe mensagem de falha no pagamento. <br> 6b. O locatário pode tentar novamente com outra forma. |
+| **Fluxo alternativo 2 – Embarcação não disponível** | 1a. O sistema informa que a embarcação já está reservada para o período. |
+| **Pós-condições** | Reserva registrada e pagamento confirmado. |
+
+<summary><h3>CANCELAR RESERVA (LOCATÁRIO)</h3></summary>
+
+| **Atores**       | Locatário, Instituição Financeira |
+|------------------|------------------------------------|
+| **Pré-condições**| A reserva foi confirmada, mas a data de início ainda não chegou. |
+| **Fluxo básico** | 1. O locatário acessa sua lista de reservas. <br> 2. Seleciona a reserva que deseja cancelar. <br> 3. Clica em “Cancelar Reserva”. <br> 4. O sistema solicita confirmação. <br> 5. Após confirmação, o sistema cancela a reserva. <br> 6. O sistema notifica a Instituição Financeira para iniciar o processo de reembolso (integral ou parcial, conforme política). <br> 7. O locador é notificado sobre o cancelamento. |
+| **Fluxo alternativo 1 – Cancelamento fora do prazo** | 3a. O sistema detecta que o prazo para cancelamento expirou. <br> 3b. Exibe a mensagem: “Não é possível cancelar a reserva. O prazo permitido foi excedido.” |
+| **Fluxo alternativo 2 – Erro técnico no momento do cancelamento** | 4a. O usuário confirma o cancelamento. <br> 4b. O sistema tenta processar o cancelamento, mas ocorre uma falha interna (ex: timeout, erro de banco de dados). <br> 4c. O sistema exibe a mensagem: “Não foi possível concluir o cancelamento. Tente novamente ou entre em contato com o suporte.” |
+| **Pós-condições** | Reserva cancelada. Reembolso iniciado (total ou parcial) e locador notificado. |
+
+<summary><h3>CANCELAR RESERVA (LOCADOR)</h3></summary>
+
+| **Ator**         | Locador |
+|------------------|---------|
+| **Pré-condições**| A reserva foi confirmada, mas a data de início ainda não chegou. |
+| **Fluxo básico** | 1. O locador acessa sua lista de reservas. <br> 2. Seleciona a reserva que deseja cancelar. <br> 3. Clica em “Cancelar Reserva”. <br> 4. O sistema solicita confirmação. <br> 5. Após confirmação, o sistema cancela a reserva. <br> 6. O sistema notifica a Instituição Financeira para processar o reembolso integral ao locatário. <br> 7. O locatário é notificado sobre o cancelamento. |
+| **Fluxo alternativo 1 – Cancelamento fora do prazo técnico (erro ou instabilidade)** | 3a. O sistema detecta instabilidade ou impossibilidade de processar o cancelamento. <br> 3b. Exibe mensagem informando erro e orienta a tentar novamente ou contatar o suporte. |
+| **Fluxo alternativo 2 – Falha na comunicação com a Instituição Financeira** | 6a. O sistema tenta notificar a Instituição Financeira para o reembolso, mas ocorre uma falha na integração. <br> 6b. O sistema exibe a mensagem: “Cancelamento registrado, mas houve um erro no processamento do reembolso. O suporte foi notificado.” <br> 6c. O erro é registrado e um ticket automático é gerado para análise da equipe técnica. |
+| **Pós-condições** | Reserva cancelada. Reembolso integral processado para o locatário. Histórico atualizado no perfil do locador. |
+
+<summary><h3>CHECK-IN (LOCATARIO)</h3></summary>
+
+| **Ator**         | Locatário |
+|------------------|-----------|
+| **Pré-condições**| A reserva está ativa e a data/hora de início da locação foi atingida. |
+| **Fluxo básico** | 1. O locatário chega ao local da embarcação no horário agendado. <br> 2. Acessa a área de check-in da reserva na plataforma. <br> 3. Aguarda a confirmação de presença e autorização do locador. <br> 4. Confirma o início da utilização na plataforma. <br> 5. O sistema registra o check-in e marca a reserva como "Em andamento". |
+| **Fluxo alternativo 1 – Atraso do locador** | 2a. O locador ainda não chegou ao local ou não confirmou presença. <br> 2b. O sistema exibe: “Aguardando confirmação do locador para iniciar o check-in.” <br> 2c. O locatário pode acionar suporte ou aguardar. |
+| **Fluxo alternativo 2 – Problemas na embarcação identificados** | 3a. O locatário encontra problemas na embarcação e opta por não confirmar o check-in. <br> 3b. O sistema oferece a opção de registrar a ocorrência e solicitar ajuda da plataforma. |
+| **Pós-condições** | Check-in registrado. A embarcação está liberada para uso e a reserva passa a ser considerada “Em andamento”. |
+
+<summary><h3>CHECK-IN (LOCADOR)</h3></summary>
+
+| **Ator**         | Locador |
+|------------------|---------|
+| **Pré-condições**| A reserva está ativa e a data/hora de início da locação foi atingida. |
+| **Fluxo básico** | 1. O locador chega ao local da embarcação no horário agendado. <br> 2. Acessa a área de check-in da reserva na plataforma. <br> 3. Verifica a presença do locatário e as condições da embarcação. <br> 4. Confirma o início da utilização na plataforma. <br> 5. O sistema registra o check-in e marca a reserva como "Em andamento". |
+| **Fluxo alternativo 1 – Atraso do locatário** | 2a. O locatário ainda não chegou ao local. <br> 2b. O sistema exibe: “Aguardando confirmação do locatário para iniciar o check-in.” <br> 2c. O locador pode contatar o locatário ou aguardar o tempo de tolerância. |
+| **Fluxo alternativo 2 – Locatário não aparece** | 3a. O locador aguarda por um período definido (ex: 30 minutos) e o locatário não aparece. <br> 3b. O sistema oferece a opção de registrar ausência e cancelar a reserva por “no-show”, aplicando políticas previstas. |
+| **Pós-condições** | Check-in registrado com sucesso e uso da embarcação iniciado. Reserva marcada como "Em andamento". |
+
+<summary><h3>CHECK-OUT (LOCATARIO)</h3></summary>
+
+| **Ator**         | Locatário |
+|------------------|-----------|
+| **Pré-condições**| A reserva está em andamento e o período contratado chegou ao fim. |
+| **Fluxo básico** | 1. O locatário retorna a embarcação ao local combinado. <br> 2. Acessa a área de check-out na plataforma. <br> 3. Confirma o término da utilização. <br> 4. Aguarda a confirmação do locador. <br> 5. O sistema registra o check-out. <br> 6. A plataforma libera a opção de avaliação. |
+| **Fluxo alternativo 1 – Locador ausente** | 4a. O locador não está presente para confirmar o check-out. <br> 4b. O sistema orienta o locatário a registrar fotos e finalizar sua parte do processo. <br> 4c. O locador poderá confirmar posteriormente ou abrir uma disputa. |
+| **Fluxo alternativo 2 – Divergência sobre o estado da embarcação** | 3a. O locatário devolve a embarcação em condições diferentes do que o locador alega. <br> 3b. O sistema orienta a registrar imagens e comentários. <br> 3c. Caso haja disputa, a plataforma entra em contato com ambas as partes. |
+| **Pós-condições** | Check-out realizado. Reserva finalizada. Avaliações disponíveis para preenchimento. |
+
+<summary><h3>CHECK-OUT (LOCADOR)</h3></summary>
+
+| **Ator**         | Locador |
+|------------------|---------|
+| **Pré-condições**| A reserva está em andamento e o período contratado chegou ao fim. |
+| **Fluxo básico** | 1. O locador recebe a embarcação devolvida pelo locatário. <br> 2. Acessa a área de check-out na plataforma. <br> 3. Verifica o estado da embarcação. <br> 4. Confirma o término da reserva. <br> 5. O sistema registra o check-out. <br> 6. A plataforma libera a opção de avaliação. |
+| **Fluxo alternativo 1 – Danos na embarcação** | 3a. O locador identifica danos ou anormalidades. <br> 3b. Registra o ocorrido na plataforma com fotos e comentários. <br> 3c. O sistema inicia processo de disputa ou encaminha para o suporte. |
+| **Fluxo alternativo 2 – Locatário ausente no momento da devolução** | 2a. O locador vai até o local combinado e o locatário não aparece. <br> 2b. O sistema orienta o locador a registrar a tentativa de recebimento e aguardar um período definido. <br> 2c. Caso o locatário não se manifeste, o sistema marca como devolução incompleta e abre disputa. |
+| **Pós-condições** | Check-out registrado. Reserva finalizada. Avaliações liberadas. Eventuais disputas encaminhadas, se aplicável. |
+
+<summary><h3>GERENCIAR ANÚNCIO</h3></summary>
+
+| **Ator**         | Locador |
+|------------------|---------|
+| **Pré-condições**| Locador autenticado na plataforma. |
+| **Fluxo básico** | 1. O locador acessa sua área de anúncios. <br> 2. Escolhe entre publicar, editar ou remover um anúncio. <br> 3. Insere ou altera informações da embarcação (fotos, descrição, preço, disponibilidade). <br> 4. Salva as alterações. <br> 5. O sistema atualiza o anúncio. |
+| **Fluxo alternativo 1 – Dados inválidos** | 3a. O locador deixa campos obrigatórios em branco. <br> 4a. O sistema exibe mensagem de erro. |
+| **Fluxo alternativo 2 – Tentativa de remoção de anúncio com reserva ativa** | 2a. O locador tenta remover um anúncio vinculado a uma reserva futura ou em andamento. <br> 2b. O sistema bloqueia a ação e exibe: “Este anúncio não pode ser removido, pois está vinculado a uma reserva ativa.” |
+| **Fluxo alternativo 3 – Erro de conexão ou falha de sistema** | 4a. O locador preenche tudo corretamente e clica em "Salvar", mas ocorre um erro interno. <br> 4b. O sistema exibe: “Erro ao salvar o anúncio. Tente novamente ou contate o suporte.” <br> 4c. As alterações são armazenadas localmente (cache) e o sistema oferece tentativa posterior automática. |
+| **Pós-condições** | Anúncio criado ou atualizado com sucesso. |
 
