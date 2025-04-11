@@ -6,7 +6,7 @@
 
 <summary><h3>3.2 Especificação do Cenário de Caso de Uso</h3></summary>
 
-### AFILIAR-SE (LOCATÁRIO)
+## AFILIAR-SE (LOCATÁRIO)
 
 | **Ator**         | Locatário |
 |------------------|-----------|
@@ -16,7 +16,7 @@
 | **Fluxo alternativo 2 – Dados inválidos** | 3b. O usuário deixa campos obrigatórios em branco ou insere dados inválidos. <br> 4b. O sistema exibe mensagens de validação. |
 | **Pós-condições** | Conta de locatário criada e usuário autenticado, com acesso liberado à busca e reserva de embarcações. |
                                                                                                                        
-### AFILIAR-SE (LOCADOR)
+## AFILIAR-SE (LOCADOR)
 
 | **Ator**         | Locador |
 |------------------|---------|
