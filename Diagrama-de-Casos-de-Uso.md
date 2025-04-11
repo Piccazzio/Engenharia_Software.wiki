@@ -130,4 +130,35 @@
 
 ![image](https://github.com/user-attachments/assets/c915ca4e-aef1-4bf1-9133-5beeedb8049b)
 
+### Protótipo
+
+### Requisitos Funcionais
+
+| **ID RF** | **Descrição**                                                                 |
+|-----------|--------------------------------------------------------------------------------|
+| RF01      | O sistema deve permitir que o usuário se cadastre como Locador ou Locatário.  |
+| RF02      | O sistema deve permitir que Locadores publiquem, editem e removam anúncios.   |
+| RF03      | O sistema deve permitir que Locatários realizem reservas de embarcações.      |
+| RF04      | O sistema deve permitir que Locatários e Locadores realizem check-in e check-out. |
+| RF05      | O sistema deve permitir o cancelamento de reservas por ambas as partes.       |
+| RF06      | O sistema deve processar reembolsos automaticamente conforme a política de cancelamento. |
+| RF07      | O sistema deve permitir que Locadores avaliem Locatários e vice-versa após o check-out. |
+| RF08      | O sistema deve notificar as partes envolvidas em cada etapa da reserva.       |
+| RF09      | O sistema deve registrar e exibir o histórico de avaliações de usuários.      |
+| RF10      | O sistema deve permitir à Instituição Financeira intermediar os pagamentos e reembolsos. |
+
+### Requisitos Não Funcionais
+
+| **ID RNF** | **Descrição**                                                                                      | **Classificação**         |
+|------------|-----------------------------------------------------------------------------------------------------|----------------------------|
+| RNF01      | O sistema deve estar disponível 24 horas por dia, 7 dias por semana.                               | Disponibilidade            |
+| RNF02      | O sistema deve responder a qualquer requisição em até 2 segundos.                                  | Desempenho                 |
+| RNF03      | Os dados dos usuários devem ser armazenados de forma criptografada.                                | Segurança                  |
+| RNF04      | O sistema deve ser acessível por navegadores modernos e dispositivos móveis.                       | Usabilidade/Portabilidade  |
+| RNF05      | O sistema deve realizar backups automáticos diariamente.                                           | Confiabilidade             |
+| RNF06      | A plataforma deve seguir as normas da LGPD para tratamento de dados pessoais.                      | Regulamentação/Segurança   |
+| RNF07      | A interface do sistema deve seguir padrões de acessibilidade (ex: contraste, navegação por teclado).| Usabilidade/Acessibilidade |
+| RNF08      | O sistema deve suportar até 10 mil usuários simultâneos.                                           | Escalabilidade             |
+| RNF09      | A aplicação deve ser desenvolvida utilizando arquitetura de microsserviços.                        | Arquitetura                |
+| RNF10      | O sistema deve ter logs de todas as operações críticas (check-in, check-out, pagamento etc).       | Auditabilidade/Segurança   |
 
