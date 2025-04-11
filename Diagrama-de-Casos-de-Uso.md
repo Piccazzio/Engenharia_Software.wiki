@@ -6,7 +6,7 @@
 
 <summary><h3>3.2 Especificação do Cenário de Caso de Uso</h3></summary>
 
-<summary><h3>AFILIAR-SE (LOCATÁRIO)</h3></summary>
+### AFILIAR-SE (LOCATÁRIO)
 
 | **Ator**         | Locatário |
 |------------------|-----------|
@@ -16,7 +16,7 @@
 | **Fluxo alternativo 2 – Dados inválidos** | 3b. O usuário deixa campos obrigatórios em branco ou insere dados inválidos. <br> 4b. O sistema exibe mensagens de validação. |
 | **Pós-condições** | Conta de locatário criada e usuário autenticado, com acesso liberado à busca e reserva de embarcações. |
                                                                                                                        
-<summary><h3>AFILIAR-SE (LOCADOR)</h3></summary>
+### AFILIAR-SE (LOCADOR)
 
 | **Ator**         | Locador |
 |------------------|---------|
@@ -27,7 +27,7 @@
 | **Fluxo alternativo 3 – Documentos recusados** | 8a. Os documentos enviados não são aprovados. <br> 9a. O sistema notifica o locador para reenviar documentos válidos. |
 | **Pós-condições** | Conta de locador criada, com o status “em análise” até aprovação da verificação. Após aprovação, o locador pode cadastrar e publicar embarcações. |
 
-<summary><h3>AVALIAR (LOCATARIO)</h3></summary>
+### AVALIAR (LOCATARIO)
 
 | **Ator**         | Locatário |
 |------------------|-----------|
@@ -36,7 +36,7 @@
 | **Fluxo alternativo 1 – Reserva ainda não concluída** | 3a. O sistema detecta que a reserva ainda não foi encerrada. <br> 3b. Exibe a mensagem: “A avaliação só pode ser feita após o check-out.” |
 | **Pós-condições** | Avaliação registrada e visível no perfil do locador e/ou embarcação avaliada. |
 
-<summary><h3>AVALIAR (LOCADOR)</h3></summary>
+### AVALIAR (LOCADOR)
 
 | **Ator**         | Locador |
 |------------------|---------|
@@ -45,7 +45,7 @@
 | **Fluxo alternativo 1 – Reserva ainda não concluída** | 3a. O sistema detecta que a reserva ainda está em andamento. <br> 3b. Exibe a mensagem: “A avaliação só pode ser feita após o check-out.” |
 | **Pós-condições** | Avaliação registrada e visível no perfil do locatário avaliado. |
 
-<summary><h3>RESERVAR</h3></summary>
+### RESERVAR
 
 | **Atores**       | Locatário, Instituição Financeira |
 |------------------|------------------------------------|
@@ -55,7 +55,7 @@
 | **Fluxo alternativo 2 – Embarcação não disponível** | 1a. O sistema informa que a embarcação já está reservada para o período. |
 | **Pós-condições** | Reserva registrada e pagamento confirmado. |
 
-<summary><h3>CANCELAR RESERVA (LOCATÁRIO)</h3></summary>
+### CANCELAR RESERVA (LOCATÁRIO)
 
 | **Atores**       | Locatário, Instituição Financeira |
 |------------------|------------------------------------|
@@ -65,7 +65,7 @@
 | **Fluxo alternativo 2 – Erro técnico no momento do cancelamento** | 4a. O usuário confirma o cancelamento. <br> 4b. O sistema tenta processar o cancelamento, mas ocorre uma falha interna (ex: timeout, erro de banco de dados). <br> 4c. O sistema exibe a mensagem: “Não foi possível concluir o cancelamento. Tente novamente ou entre em contato com o suporte.” |
 | **Pós-condições** | Reserva cancelada. Reembolso iniciado (total ou parcial) e locador notificado. |
 
-<summary><h3>CANCELAR RESERVA (LOCADOR)</h3></summary>
+### CANCELAR RESERVA (LOCADOR)
 
 | **Ator**         | Locador |
 |------------------|---------|
@@ -75,7 +75,7 @@
 | **Fluxo alternativo 2 – Falha na comunicação com a Instituição Financeira** | 6a. O sistema tenta notificar a Instituição Financeira para o reembolso, mas ocorre uma falha na integração. <br> 6b. O sistema exibe a mensagem: “Cancelamento registrado, mas houve um erro no processamento do reembolso. O suporte foi notificado.” <br> 6c. O erro é registrado e um ticket automático é gerado para análise da equipe técnica. |
 | **Pós-condições** | Reserva cancelada. Reembolso integral processado para o locatário. Histórico atualizado no perfil do locador. |
 
-<summary><h3>CHECK-IN (LOCATARIO)</h3></summary>
+### CHECK-IN (LOCATARIO)
 
 | **Ator**         | Locatário |
 |------------------|-----------|
@@ -85,7 +85,7 @@
 | **Fluxo alternativo 2 – Problemas na embarcação identificados** | 3a. O locatário encontra problemas na embarcação e opta por não confirmar o check-in. <br> 3b. O sistema oferece a opção de registrar a ocorrência e solicitar ajuda da plataforma. |
 | **Pós-condições** | Check-in registrado. A embarcação está liberada para uso e a reserva passa a ser considerada “Em andamento”. |
 
-<summary><h3>CHECK-IN (LOCADOR)</h3></summary>
+### CHECK-IN (LOCADOR)
 
 | **Ator**         | Locador |
 |------------------|---------|
@@ -95,7 +95,7 @@
 | **Fluxo alternativo 2 – Locatário não aparece** | 3a. O locador aguarda por um período definido (ex: 30 minutos) e o locatário não aparece. <br> 3b. O sistema oferece a opção de registrar ausência e cancelar a reserva por “no-show”, aplicando políticas previstas. |
 | **Pós-condições** | Check-in registrado com sucesso e uso da embarcação iniciado. Reserva marcada como "Em andamento". |
 
-<summary><h3>CHECK-OUT (LOCATARIO)</h3></summary>
+### CHECK-OUT (LOCATARIO)
 
 | **Ator**         | Locatário |
 |------------------|-----------|
@@ -105,7 +105,7 @@
 | **Fluxo alternativo 2 – Divergência sobre o estado da embarcação** | 3a. O locatário devolve a embarcação em condições diferentes do que o locador alega. <br> 3b. O sistema orienta a registrar imagens e comentários. <br> 3c. Caso haja disputa, a plataforma entra em contato com ambas as partes. |
 | **Pós-condições** | Check-out realizado. Reserva finalizada. Avaliações disponíveis para preenchimento. |
 
-<summary><h3>CHECK-OUT (LOCADOR)</h3></summary>
+### CHECK-OUT (LOCADOR)
 
 | **Ator**         | Locador |
 |------------------|---------|
@@ -115,7 +115,7 @@
 | **Fluxo alternativo 2 – Locatário ausente no momento da devolução** | 2a. O locador vai até o local combinado e o locatário não aparece. <br> 2b. O sistema orienta o locador a registrar a tentativa de recebimento e aguardar um período definido. <br> 2c. Caso o locatário não se manifeste, o sistema marca como devolução incompleta e abre disputa. |
 | **Pós-condições** | Check-out registrado. Reserva finalizada. Avaliações liberadas. Eventuais disputas encaminhadas, se aplicável. |
 
-<summary><h3>GERENCIAR ANÚNCIO</h3></summary>
+### GERENCIAR ANÚNCIO
 
 | **Ator**         | Locador |
 |------------------|---------|
