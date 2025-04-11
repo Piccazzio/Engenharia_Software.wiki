@@ -6,7 +6,7 @@
 
 <summary><h3>3.2 Especificação do Cenário de Caso de Uso</h3></summary>
 
-AFILIAR-SE (LOCATÁRIO)
+<h3>AFILIAR-SE (LOCATÁRIO)</h3>
 
 | **Ator**         | Locatário |
 |------------------|-----------|
