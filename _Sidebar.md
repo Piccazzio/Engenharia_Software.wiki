@@ -9,3 +9,8 @@
   - [2.2 Diagrama de Classes de Domínio](https://github.com/Piccazzio/Engenharia_Software/wiki/Contexto-de-Neg%C3%B3cios-e-Processos#22-diagrama-de-classes-de-dom%C3%ADnio)
 - [3 Casos de Uso e Requisitos](https://github.com/Piccazzio/Engenharia_Software/wiki/Diagrama-de-Casos-de-Uso#3-casos-de-uso-e-requisitos)
   - [3.1 Diagrama de Casos de Uso](https://github.com/Piccazzio/Engenharia_Software/wiki/Diagrama-de-Casos-de-Uso#31-diagrama-de-casos-de-uso)
+  - [3.2 Especificação do Cenário de Caso de Uso](https://github.com/Piccazzio/Engenharia_Software/wiki/Diagrama-de-Casos-de-Uso#32-especifica%C3%A7%C3%A3o-do-cen%C3%A1rio-de-caso-de-uso)
+  - [3.3 Diagrama de Estados](https://github.com/Piccazzio/Engenharia_Software/wiki/Diagrama-de-Casos-de-Uso#33-diagrama-de-estados)
+  - [3.4 Protótipo](https://github.com/Piccazzio/Engenharia_Software/wiki/Diagrama-de-Casos-de-Uso#34-prot%C3%B3tipo)
+  - [3.5 Requisitos Funcionais](https://github.com/Piccazzio/Engenharia_Software/wiki/Diagrama-de-Casos-de-Uso#35-requisitos-funcionais)
+  - [3.6 Requisitos Não Funcionais](https://github.com/Piccazzio/Engenharia_Software/wiki/Diagrama-de-Casos-de-Uso#36-requisitos-n%C3%A3o-funcionais)
