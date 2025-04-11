@@ -1,10 +1,10 @@
 ## 3. Casos de Uso e Requisitos
 
-### 3.1 Diagrama de Casos de Uso
+<summary><h3>3.1 Diagrama de Casos de Uso</h3></summary>
 
 ![image](https://github.com/user-attachments/assets/43566992-82d5-49e0-9081-480a1822b178)
 
-### 3.2 Especificação do Cenário de Caso de Uso
+<summary><h3>3.2 Especificação do Cenário de Caso de Uso</h3></summary>
 
 <summary><h3>AFILIAR-SE (LOCATÁRIO)</h3></summary>
 
@@ -126,7 +126,7 @@
 | **Fluxo alternativo 3 – Erro de conexão ou falha de sistema** | 4a. O locador preenche tudo corretamente e clica em "Salvar", mas ocorre um erro interno. <br> 4b. O sistema exibe: “Erro ao salvar o anúncio. Tente novamente ou contate o suporte.” <br> 4c. As alterações são armazenadas localmente (cache) e o sistema oferece tentativa posterior automática. |
 | **Pós-condições** | Anúncio criado ou atualizado com sucesso. |
 
-### 3.3 Diagrama de Estados
+<summary><h3>3.3 Diagrama de Estados</h3></summary>
 
 ![image](https://github.com/user-attachments/assets/c915ca4e-aef1-4bf1-9133-5beeedb8049b)
 
