@@ -130,9 +130,9 @@ GERENCIAR ANÚNCIO
 
 ![image](https://github.com/user-attachments/assets/c915ca4e-aef1-4bf1-9133-5beeedb8049b)
 
-### Protótipo
+### 3.4 Protótipo
 
-### Requisitos Funcionais
+### 3.5 Requisitos Funcionais
 
 | **ID RF** | **Descrição**                                                                 |
 |-----------|--------------------------------------------------------------------------------|
@@ -147,7 +147,7 @@ GERENCIAR ANÚNCIO
 | RF09      | O sistema deve registrar e exibir o histórico de avaliações de usuários.      |
 | RF10      | O sistema deve permitir à Instituição Financeira intermediar os pagamentos e reembolsos. |
 
-### Requisitos Não Funcionais
+### 3.6 Requisitos Não Funcionais
 
 | **ID RNF** | **Descrição**                                                                                      | **Classificação**         |
 |------------|-----------------------------------------------------------------------------------------------------|----------------------------|
