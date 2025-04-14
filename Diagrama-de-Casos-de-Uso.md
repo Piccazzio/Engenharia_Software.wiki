@@ -132,6 +132,51 @@ GERENCIAR ANÚNCIO
 
 ### 3.4 Protótipo
 
+TELA DE LOGIN
+
+![image](https://github.com/user-attachments/assets/721b6d98-9b2d-4cc1-ad28-eb92cb7985b1)
+
+CADASTRO (LOCADOR)
+
+![image](https://github.com/user-attachments/assets/27834345-4fa5-4e19-a9ee-80a715fb861c)
+
+CADASTRO (LOCATÁRIO)
+
+![image](https://github.com/user-attachments/assets/600a71e9-6f88-491b-bf17-c9d9ad395eae)
+
+PÁGINA PRINCIPAL
+
+![image](https://github.com/user-attachments/assets/da4069e6-0819-472b-9931-3a5911926e5a)
+
+RESERVAR
+
+![image](https://github.com/user-attachments/assets/ce9a8642-cd07-4894-bfb9-82a2e1485d95)
+
+ÁREA DO LOCATÁRIO
+
+![image](https://github.com/user-attachments/assets/746e7e5c-e9ac-4740-898c-dd4a73f63e99)
+
+ÁREA DO LOCADOR
+
+![image](https://github.com/user-attachments/assets/3cbe8403-d476-44fe-9879-5b4257e5fcb3)
+
+CANCELAR RESERVA (LOCADOR)
+
+![image](https://github.com/user-attachments/assets/ec6b0377-34b1-4657-ac1d-dfe28feb072a)
+
+CANCELAR RESERVA (LOCATÁRIO)
+
+![image](https://github.com/user-attachments/assets/fca987ca-fac5-4bfa-add6-c2d50de299d2)
+
+AVALIAR (LOCATÁRIO)
+
+![image](https://github.com/user-attachments/assets/5aaaf4cd-3383-4b42-b151-52050ba25218)
+
+AVALIAR (LOCADOR)
+
+![image](https://github.com/user-attachments/assets/ea4dc571-ee3f-4e76-b7d4-31560ee34080)
+
+
 ### 3.5 Requisitos Funcionais
 
 | **ID RF** | **Descrição**                                                                 |
