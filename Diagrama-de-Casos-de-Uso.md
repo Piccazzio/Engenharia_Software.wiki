@@ -176,6 +176,9 @@ AVALIAR (LOCADOR)
 
 ![image](https://github.com/user-attachments/assets/ea4dc571-ee3f-4e76-b7d4-31560ee34080)
 
+PAGAMENTO
+
+![image](https://github.com/user-attachments/assets/e4f575a0-daa0-4b08-aab4-aaa0753b23d9)
 
 ### 3.5 Requisitos Funcionais
 
