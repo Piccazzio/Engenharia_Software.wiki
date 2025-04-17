@@ -6,38 +6,90 @@
 
 <summary><h3>3.2 Especificação do Cenário de Caso de Uso</h3></summary>
 
-AFILIAR-SE (LOCATÁRIO)
+### Caso de Uso AFILIAR-SE (LOCATÁRIO)
+**Ator:** Locatário <br>
+**Pré-condições:** O usuário acessa a plataforma e ainda não possui uma conta. <br>
 
-| Caso de Uso | Afiliar-se (Locatário) |
+**Fluxo Básico**
+| Ator | Sistema |
 |------------------|-----------|
-| **Ator**| Locatário |
-| **Pré-condições**| O usuário acessa a plataforma e ainda não possui uma conta. |
-| **Fluxo básico** | 1. O usuário acessa a página de cadastro. <br> 2. Informa dados pessoais, e-mail e cria uma senha. <br> 3. Seleciona a opção "Quero alugar embarcações (Locatário)". <br> 4. Aceita os termos de uso. <br> 5. Clica em “Cadastrar”. <br> 6. O sistema valida os dados e cria a conta. <br> 7. O sistema redireciona o locatário para a tela inicial da plataforma. |
-| **Fluxo alternativo 1 – E-mail já cadastrado** | 3a. O sistema identifica que o e-mail informado já existe. <br> 4a. Exibe mensagem de erro e solicita outro e-mail. |
-| **Fluxo alternativo 2 – Dados inválidos** | 3b. O usuário deixa campos obrigatórios em branco ou insere dados inválidos. <br> 4b. O sistema exibe mensagens de validação. |
-| **Pós-condições** | Conta de locatário criada e usuário autenticado, com acesso liberado à busca e reserva de embarcações. |
+| 1. O usuário acessa a plataforma e clica em “Cadastrar”. | 2.	O sistema exibe um formulário de cadastro, com a opção de escolher entre “Locador” e “Locatário”. A opção “Locador” vem selecionada por padrão. |
+| 3. O usuário seleciona a opção “Locatário”.| 4. O sistema atualiza o formulário, exibindo os campos específicos para cadastro de locatário.|
+| 5. O usuário preenche o formulário com seus dados e clica em “Cadastrar-se”. | 6. O sistema valida os dados fornecidos (como formato da senha) e verifica se os “Termos de uso” foram aceitos. Se tudo estiver correto, envia um e-mail com um código de confirmação. |
+| 7. O usuário insere o código recebido por e-mail e clica em “Confirmar”. | 8.	O sistema valida o código. Caso seja válido, finaliza o cadastro e redireciona o usuário para a tela principal da plataforma. |
+
+**Fluxo Alternativo - E-mail já vinculado**
+| Ator | Sistema |
+|------------------|-----------|
+| 1. No passo 5 do fluxo principal, o usuário informa um e-mail que já está cadastrado na plataforma.| 2. O sistema exibe uma mensagem de erro informando que o e-mail já está em uso.|
+| 3. O usuário informa um novo e-mail e clica novamente em “Cadastrar-se”. | 4.	O sistema verifica se o novo e-mail não está vinculado a outra conta. Caso esteja disponível, prossegue com a validação dos dados e envia o código de confirmação para o novo e-mail informado. |
+
+**Fluxo Alternativo - Dados inválidos** 
+| Ator | Sistema |
+|------------------|-----------|
+| 1. No passo 5 do fluxo principal, o usuário deixa campos obrigatórios em branco ou insere dados inválidos (como uma senha fraca ou CPF mal formatado).| 2. O sistema exibe uma mensagem de erro indicando os campos com problemas e destaca visualmente os mesmos.|
+| 3. O usuário corrige e preenche os campos novamente. | 4. O sistema realiza uma nova validação. Caso todos os dados estejam corretos, o sistema envia um e-mail com o código de confirmação para o e-mail informado.|
+
+**Pós-condições:** Conta de locatário criada e usuário autenticado, com acesso liberado à busca e reserva de embarcações. <br> <br>
+
                                                                                                                        
-AFILIAR-SE (LOCADOR)
+### Caso de Uso AFILIAR-SE (LOCADOR)
+**Ator:** Locador <br>
+**Pré-condições:** O usuário acessa a plataforma e ainda não possui uma conta cadastrada na plataforma. <br>
 
-| **Ator**         | Locador |
-|------------------|---------|
-| **Pré-condições**| O usuário acessa a plataforma e ainda não possui uma conta. |
-| **Fluxo básico** | 1. O usuário acessa a página de cadastro. <br> 2. Informa dados pessoais, e-mail e cria uma senha. <br> 3. Seleciona a opção "Quero anunciar embarcações (Locador)". <br> 4. Aceita os termos de uso. <br> 5. Clica em “Cadastrar”. <br> 6. O sistema valida os dados e cria a conta. <br> 7. O sistema redireciona o usuário para a etapa de verificação de perfil: <br>&nbsp;&nbsp;&nbsp;&nbsp;• Upload de documentos pessoais e de posse da embarcação. <br>&nbsp;&nbsp;&nbsp;&nbsp;• Informações bancárias para recebimento de pagamentos. <br> 8. O sistema envia os dados para análise da equipe de validação. <br> 9. O locador é informado de que o perfil está “em análise”. |
-| **Fluxo alternativo 1 – E-mail já cadastrado** | 3a. O sistema identifica que o e-mail informado já existe. <br> 4a. Exibe mensagem de erro e solicita outro e-mail. |
-| **Fluxo alternativo 2 – Dados inválidos** | 3b. O usuário deixa campos obrigatórios em branco ou insere dados inválidos. <br> 4b. O sistema exibe mensagens de validação. |
-| **Fluxo alternativo 3 – Documentos recusados** | 8a. Os documentos enviados não são aprovados. <br> 9a. O sistema notifica o locador para reenviar documentos válidos. |
-| **Pós-condições** | Conta de locador criada, com o status “em análise” até aprovação da verificação. Após aprovação, o locador pode cadastrar e publicar embarcações. |
-
-AVALIAR (LOCATARIO)
-
-| **Ator**         | Locatário |
+**Fluxo Básico**
+| Ator | Sistema |
 |------------------|-----------|
-| **Pré-condições**| A reserva foi concluída com sucesso (check-out realizado). |
-| **Fluxo básico** | 1. O locatário acessa a seção de avaliações. <br> 2. Visualiza a lista de reservas finalizadas. <br> 3. Escolhe a reserva que deseja avaliar. <br> 4. Atribui uma nota ao locador e à embarcação. <br> 5. Escreve um comentário sobre a experiência. <br> 6. Clica em “Enviar Avaliação”. <br> 7. O sistema salva a avaliação e a exibe no perfil do locador e/ou da embarcação. |
-| **Fluxo alternativo 1 – Reserva ainda não concluída** | 3a. O sistema detecta que a reserva ainda não foi encerrada. <br> 3b. Exibe a mensagem: “A avaliação só pode ser feita após o check-out.” |
-| **Pós-condições** | Avaliação registrada e visível no perfil do locador e/ou embarcação avaliada. |
+| 1. O usuário acessa a plataforma e clica em “Cadastrar”. | 2.	O sistema exibe o formulário de cadastro, com a opção de escolher entre “Locador” e “Locatário”. A opção “Locador” vem selecionada por padrão. |
+| 3. O usuário preenche o formulário com seus dados, anexa documento de identidade e clica em “Cadastrar-se”. | 4. O sistema valida os dados pessoais (nome, formato da senha, aceite dos termos de uso) e envia um e-mail com código de confirmação. Dados sensíveis (como conta bancária e documento de identidade) são encaminhados à equipe de validação manual. |
+| 5. O usuário insere o código recebido por e-mail e clica em “Confirmar”. | 6. O sistema valida o código. Se válido, finaliza o cadastro, redireciona o usuário para a tela principal, e exibe um pop-up informando que o perfil está em análise de validação. |
 
-AVALIAR (LOCADOR)
+**Fluxo Alternativo - Documentos recusados**
+| Ator | Sistema |
+|------------------|-----------|
+| 1. Após o passo 6 do fluxo principal, o usuário aguarda o retorno da validação de seus documentos.| 2. O sistema realiza a validação e detecta inconsistências ou erros nos documentos enviados. O status do cadastro como Locador é alterado para "Incompleto". Os motivos da recusa são exibidos ao usuário (como documento ilegível, divergência de dados ou ausência de conta bancária). |
+| 3. O usuário corrige ou reenvia os documentos solicitados e submete novamente para validação. | 4. O sistema reencaminha os documentos para a equipe de validação. |
+
+**Pós-condições:** Conta de locador criada, com o status “em análise” até aprovação da verificação. Após aprovação, o locador pode cadastrar e publicar embarcações. <br> <br>
+
+
+### Caso de Uso AVALIAR (LOCATÁRIO)
+**Ator:** Locatário <br>
+**Pré-condições:** A reserva foi concluída com sucesso (check-out realizado). <br>
+
+**Fluxo Básico**
+| Ator | Sistema |
+|------------------|-----------|
+| 1. O usuário acessa a seção “Minhas Reservas” e seleciona a reserva desejada para avaliar. Por protocolo, somente reservas finalizadas há no máximo 30 dias estão disponíveis para avaliação. | 2. O sistema verifica a elegibilidade da reserva. Caso esteja dentro do prazo, exibe um formulário de avaliação com campos para comentário e nota. Se uma avaliação já tiver sido feita, o sistema carrega os dados anteriormente salvos para possível edição (se permitido). |
+| 3. O usuário escreve um comentário e atribui uma nota ao locador e à embarcação. Em seguida, clica no botão “Avaliar”. | 4. O sistema realiza a validação do conteúdo textual, identificando possíveis xingamentos ou termos ofensivos explícitos. Se o conteúdo for adequado, a avaliação é salva e exibida no perfil do locador e/ou na página da embarcação correspondente. |
+
+**Fluxo Alternativo - Documentos recusados**
+| Ator | Sistema |
+|------------------|-----------|
+| 1. Na etapa 3, o usuário escreve um comentário com linguagem ofensiva explícita e tenta enviar a avaliação.| 2. O sistema realiza a validação do conteúdo textual e detecta termos inadequados (palavrões e xingamentos). O envio da avaliação é bloqueado. Exibindo uma mensagem de alerta ao usuário. |
+| 3. O usuário edita o comentário e tenta reenviar a avaliação. | 4. O sistema reanálise o conteúdo. Se agora estiver dentro dos padrões, prossegue com o fluxo principal: salva a avaliação e a exibe no perfil correspondente. |
+
+**Pós-condições:** Avaliação registrada e visível no perfil do locador e/ou embarcação avaliada. <br> <br>
+
+
+### Caso de Uso AVALIAR (LOCADOR)
+**Ator:** Locador <br>
+**Pré-condições:** A reserva foi concluída com sucesso (check-out realizado). <br>
+
+**Fluxo Básico**
+| Ator | Sistema |
+|------------------|-----------|
+| 1. O usuário acessa a seção “Minhas Reservas” e seleciona a reserva desejada para avaliar. Por protocolo, somente reservas finalizadas há no máximo 30 dias estão disponíveis para avaliação. | 2. O sistema verifica a elegibilidade da reserva. Caso esteja dentro do prazo, exibe um formulário de avaliação com campos para comentário e nota. Se uma avaliação já tiver sido feita, o sistema carrega os dados anteriormente salvos para possível edição (se permitido). |
+| 3. O usuário escreve um comentário e atribui uma nota ao locatário. Em seguida, clica no botão “Avaliar”. | 4. O sistema realiza a validação do conteúdo textual, identificando possíveis xingamentos ou termos ofensivos explícitos. Se o conteúdo for adequado, a avaliação é salva e exibida no perfil do locatário. |
+
+**Fluxo Alternativo - Comentário com Linguagem Inadequada**
+| Ator | Sistema |
+|------------------|-----------|
+| 1. Na etapa 3, o usuário escreve um comentário com linguagem ofensiva explícita e tenta enviar a avaliação. | 2. O sistema realiza a validação do conteúdo textual e detecta termos inadequados (palavrões e xingamentos). O envio da avaliação é bloqueado. Exibindo uma mensagem de alerta ao usuário. |
+| 3. O usuário edita o comentário e tenta reenviar a avaliação. | 4. O sistema reanálise o conteúdo. Se agora estiver dentro dos padrões, prossegue com o fluxo principal: salva a avaliação e a exibe no perfil correspondente. |
+
+**Pós-condições:** Avaliação registrada e visível no perfil do locatário avaliado. <br> <br>
+
 
 | **Ator**         | Locador |
 |------------------|---------|
