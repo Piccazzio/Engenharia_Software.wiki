@@ -220,7 +220,7 @@
 
 ![image](https://github.com/user-attachments/assets/c915ca4e-aef1-4bf1-9133-5beeedb8049b)
 
-<summary> ### 3.4 Protótipo <\summary>
+<summary>### 3.4 Protótipo</summary>
 
 TELA DE LOGIN
 
@@ -270,7 +270,7 @@ PAGAMENTO
 
 ![image](https://github.com/user-attachments/assets/e4f575a0-daa0-4b08-aab4-aaa0753b23d9)
 
-<summary> ### 3.5 Requisitos Funcionais <\summary>
+<summary><h3>### 3.5 Requisitos Funcionais</h3></summary>
 
 | **ID RF** | **Descrição**                                                                 |
 |-----------|--------------------------------------------------------------------------------|
@@ -295,8 +295,7 @@ PAGAMENTO
 | RF19      | O sistema deve orientar usuários a entrarem em contato com o suporte em casos de disputa. |
 
 
-
-<summary> ### 3.6 Requisitos Não Funcionais <\summary>
+<summary><h3>3.6 Requisitos Não Funcionais</h3></summary>
 
 | **ID RNF** | **Descrição**                                                                                      | **Classificação**         |
 |------------|-----------------------------------------------------------------------------------------------------|----------------------------|
