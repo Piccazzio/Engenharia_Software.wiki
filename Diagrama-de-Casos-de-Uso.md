@@ -8,7 +8,7 @@
 
 AFILIAR-SE (LOCATÁRIO)
 
-| **Ator**         | Locatário |
+| Ator | Locatário|
 |------------------|-----------|
 | **Pré-condições**| O usuário acessa a plataforma e ainda não possui uma conta. |
 | **Fluxo básico** | 1. O usuário acessa a página de cadastro. <br> 2. Informa dados pessoais, e-mail e cria uma senha. <br> 3. Seleciona a opção "Quero alugar embarcações (Locatário)". <br> 4. Aceita os termos de uso. <br> 5. Clica em “Cadastrar”. <br> 6. O sistema valida os dados e cria a conta. <br> 7. O sistema redireciona o locatário para a tela inicial da plataforma. |
