@@ -46,7 +46,7 @@ A plataforma resolverá essas questões ao estruturar um sistema de aluguel intu
 * Efetuar pagamentos seguros via sistema integrado.
 * Contar com suporte e mediação em caso de problemas.
 
-<img width="847" alt="image" src="https://github.com/user-attachments/assets/92aca7ec-6b6c-4331-9f7c-5f9da32d173d" />
+![image](https://github.com/user-attachments/assets/d6da0c3f-d36e-44e1-9282-c92311106062)
 
 ---
 
