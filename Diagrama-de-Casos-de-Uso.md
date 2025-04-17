@@ -274,29 +274,46 @@ PAGAMENTO
 
 | **ID RF** | **Descrição**                                                                 |
 |-----------|--------------------------------------------------------------------------------|
-| RF01      | O sistema deve permitir que o usuário se cadastre como Locador ou Locatário.  |
-| RF02      | O sistema deve permitir que Locadores publiquem, editem e removam anúncios.   |
-| RF03      | O sistema deve permitir que Locatários realizem reservas de embarcações.      |
-| RF04      | O sistema deve permitir que Locatários e Locadores realizem check-in e check-out. |
-| RF05      | O sistema deve permitir o cancelamento de reservas por ambas as partes.       |
-| RF06      | O sistema deve processar reembolsos automaticamente conforme a política de cancelamento. |
-| RF07      | O sistema deve permitir que Locadores avaliem Locatários e vice-versa após o check-out. |
-| RF08      | O sistema deve notificar as partes envolvidas em cada etapa da reserva.       |
-| RF09      | O sistema deve registrar e exibir o histórico de avaliações de usuários.      |
-| RF10      | O sistema deve permitir à Instituição Financeira intermediar os pagamentos e reembolsos. |
+| RF01      | O sistema deve permitir o cadastro de novos usuários (locador e locatário).  |
+| RF02      | O sistema deve permitir login com e-mail e senha.   |
+| RF03      | O sistema deve enviar código de confirmação por e-mail para ativação de conta. |
+| RF04      | O sistema deve permitir que o locador envie documentos e dados bancários para validação. |
+| RF05      | O sistema deve permitir que o usuário visualize e edite seu perfil.       |
+| RF06      | O sistema deve permitir que o locador cadastre, edite, publique ou remova anúncios de embarcações. |
+| RF07      | O sistema deve impedir a remoção de anúncios vinculados a reservas ativas. |
+| RF08      | O sistema deve permitir que o locatário pesquise embarcações disponíveis por data e local.      |
+| RF09      | O sistema deve permitir que o locatário realize reservas.    |
+| RF10      | O sistema deve calcular o valor total da reserva com base nas datas. |
+| RF11      | O sistema deve integrar com uma instituição financeira para processar pagamentos. |
+| RF12      | O sistema deve permitir o cancelamento de reservas por ambas as partes, conforme regras. |
+| RF13      | O sistema deve notificar a instituição financeira para iniciar o processo de reembolso (total ou parcial). |
+| RF14      | O sistema deve registrar check-in com autorização do locador. |
+| RF15      | O sistema deve registrar check-out com autorização do locador e permitir registro de fotos em caso de divergência. |
+| RF16      | O sistema deve permitir que locadores e locatários avaliem a experiência após o check-out. |
+| RF17      | O sistema deve validar conteúdo textual de avaliações, bloqueando linguagem ofensiva. |
+| RF18      | O sistema deve notificar usuários sobre alterações, aprovações e cancelamentos. |
+| RF19      | O sistema deve orientar usuários a entrarem em contato com o suporte em casos de disputa. |
+
+
 
 ### 3.6 Requisitos Não Funcionais
 
 | **ID RNF** | **Descrição**                                                                                      | **Classificação**         |
 |------------|-----------------------------------------------------------------------------------------------------|----------------------------|
-| RNF01      | O sistema deve estar disponível 24 horas por dia, 7 dias por semana.                               | Disponibilidade            |
-| RNF02      | O sistema deve responder a qualquer requisição em até 2 segundos.                                  | Desempenho                 |
-| RNF03      | Os dados dos usuários devem ser armazenados de forma criptografada.                                | Segurança                  |
-| RNF04      | O sistema deve ser acessível por navegadores modernos e dispositivos móveis.                       | Usabilidade/Portabilidade  |
-| RNF05      | O sistema deve realizar backups automáticos diariamente.                                           | Confiabilidade             |
-| RNF06      | A plataforma deve seguir as normas da LGPD para tratamento de dados pessoais.                      | Regulamentação/Segurança   |
-| RNF07      | A interface do sistema deve seguir padrões de acessibilidade (ex: contraste, navegação por teclado).| Usabilidade/Acessibilidade |
-| RNF08      | O sistema deve suportar até 10 mil usuários simultâneos.                                           | Escalabilidade             |
-| RNF09      | A aplicação deve ser desenvolvida utilizando arquitetura de microsserviços.                        | Arquitetura                |
-| RNF10      | O sistema deve ter logs de todas as operações críticas (check-in, check-out, pagamento etc).       | Auditabilidade/Segurança   |
+|RNF01	     |  O sistema deve utilizar HTTPS para todas as comunicações.	                                | Segurança
+|RNF02	     |  As senhas devem ser armazenadas de forma criptografada (ex: bcrypt).                            | Segurança
+|RNF03       |	Dados sensíveis como documentos e dados bancários devem ter acesso restrito.                    | Segurança
+|RNF04       |	O sistema deve impedir publicações com linguagem ofensiva nas avaliações.	                | Segurança / Usabilidade
+|RNF05       |	O tempo de resposta deve ser inferior a 2 segundos para 95% das requisições.                    | Desempenho
+|RNF06       |	O sistema deve suportar até 100 reservas simultâneas sem perda de desempenho.	                | Desempenho / Escalabilidade
+|RNF07       |	O sistema deve escalar horizontalmente em ambientes de alta demanda.	                        | Escalabilidade
+|RNF08       |	O sistema deve ser compatível com os principais navegadores (Chrome, Firefox, Safari, Edge).	| Compatibilidade
+|RNF09       |	O layout deve ser responsivo, adaptando-se a telas de desktop, tablet e smartphone.	        | Compatibilidade / Usabilidade
+|RNF10       |	A interface deve ser intuitiva e fornecer mensagens claras ao usuário em caso de erro.	        | Usabilidade
+|RNF11       |	A navegação para ações principais não deve exigir mais de 3 cliques.	                        | Usabilidade
+|RNF12       |	O sistema deve ser desenvolvido com arquitetura modular (ex: MVC ou em camadas).	        | Manutenibilidade
+|RNF13       |	O código deve seguir boas práticas e ser versionado com Git.	                                | Manutenibilidade
+|RNF14       |	O sistema deve apresentar disponibilidade mínima de 99,5% ao mês.	                        | Confiabilidade / Disponibilidade
+|RNF15       |	O sistema deve registrar logs de falhas e exibir mensagens amigáveis em caso de erro.	        | Confiabilidade / Suporte
+
 
