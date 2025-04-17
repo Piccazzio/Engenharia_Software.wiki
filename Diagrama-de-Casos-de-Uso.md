@@ -8,7 +8,7 @@
 
 AFILIAR-SE (LOCATÁRIO)
 
-| Caso de Uso Afiliar-se (Locatário) |
+| Caso de Uso | Afiliar-se (Locatário) |
 |------------------|-----------|
 | **Ator**| Locatário |
 | **Pré-condições**| O usuário acessa a plataforma e ainda não possui uma conta. |
