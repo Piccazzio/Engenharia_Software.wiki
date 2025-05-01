@@ -2,57 +2,68 @@
 
 ---
 
-### 2. Contexto de Negócio
+## 2. Contexto de Negócio e Processos
 
-O setor náutico vem ganhando destaque como uma alternativa de lazer e turismo, impulsionado pelo interesse crescente em experiências ao ar livre. No entanto, a falta de digitalização no mercado de aluguel de embarcações dificulta o acesso a esse serviço, restringindo a oferta e afastando potenciais clientes.
+O setor de aluguel de embarcações no Brasil apresenta um cenário com grande potencial de crescimento, impulsionado pelo extenso litoral, pela cultura náutica em desenvolvimento e pela busca por experiências de lazer diferenciadas. No entanto, a dinâmica atual do mercado carece de uma infraestrutura digital robusta que conecte eficientemente a oferta e a demanda. As transações frequentemente ocorrem de forma descentralizada, por meio de redes sociais, indicações ou plataformas genéricas, o que acarreta em:
 
-Ao trazer um modelo inovador, a plataforma permitirá que os proprietários rentabilizem melhor seus ativos e que os locatários encontrem opções com mais facilidade, fortalecendo o mercado e promovendo um novo padrão de serviço no setor.
+* **Baixa Transparência:** Dificuldade em comparar preços, características das embarcações e condições de aluguel de forma padronizada.
+* **Insegurança:** Negociações informais, falta de contratos claros e ausência de mecanismos de segurança para pagamentos e resolução de disputas.
+* **Ineficiência:** Processos manuais e demorados para encontrar embarcações disponíveis, realizar reservas e efetuar pagamentos.
+* **Escalabilidade Limitada:** A natureza informal das transações dificulta o crescimento e a profissionalização do mercado.
 
----
+A introdução de uma plataforma digital dedicada ao aluguel de embarcações surge como uma solução inovadora para esses desafios. Ao criar um ambiente online estruturado e confiável, a plataforma visa:
 
-### Processos
+* **Empoderar os Proprietários:** Oferecendo uma ferramenta para divulgar suas embarcações de forma eficaz, alcançar um público maior e gerenciar reservas e pagamentos de maneira organizada.
+* **Facilitar a Vida dos Locatários:** Proporcionando um acesso fácil a uma ampla variedade de embarcações, com informações detalhadas, avaliações de outros usuários e um processo de reserva e pagamento seguro.
+* **Profissionalizar o Mercado:** Estabelecendo padrões de qualidade, segurança e transparência nas transações de aluguel de embarcações.
 
-Cadastro e Gerenciamento de Embarcações
+**Processos Principais:**
 
-* Criação de conta: Proprietários se cadastram na plataforma, fornecendo dados pessoais e documentos para verificação.
-* Registro da embarcação: É necessário preencher informações como tipo, capacidade, localização, disponibilidade, regras de uso e preço.
-* Validação e aprovação: A plataforma revisa os anúncios, garantindo que estejam completos e em conformidade com as políticas do serviço.
-* Gerenciamento: O proprietário pode editar detalhes, ajustar valores e atualizar a disponibilidade conforme necessário.
+Os processos centrais da plataforma serão:
 
-Busca, Reserva e Pagamento
-
-* Pesquisa personalizada: Locatários podem buscar embarcações filtrando por localização, tipo, data, capacidade e faixa de preço.
-* Visualização detalhada: Cada embarcação tem uma página dedicada com fotos, descrição, avaliações de usuários anteriores e condições do aluguel.
-* Solicitação de reserva: O locatário seleciona a embarcação desejada, escolhe a data e confirma a intenção de aluguel.
-* Processamento do pagamento: O valor da locação é pago diretamente na plataforma, utilizando métodos seguros, como cartão de crédito ou PIX.
-* Confirmação e comunicação: O proprietário recebe um aviso da reserva e pode aprovar ou recusar o pedido dentro de um prazo determinado.
-
-Uso da Embarcação e Pós-Locação
-
-* Retirada da embarcação: No dia da reserva, o locatário encontra o proprietário ou responsável no local combinado para a entrega e instruções de uso.
-* Uso conforme contrato: Durante o período de aluguel, o locatário deve seguir as regras estabelecidas na plataforma e pelo proprietário.
-* Devolução: A embarcação deve ser entregue no horário e condições acordadas. Caso haja danos ou descumprimento das regras, sanções podem ser aplicadas.
-* Avaliação e feedback: Após a finalização da locação, ambas as partes podem avaliar a experiência, contribuindo para a reputação do usuário e do proprietário dentro da plataforma.
-* Repasse do pagamento: O proprietário recebe o valor do aluguel, descontadas as taxas da plataforma e eventuais custos adicionais, como seguros opcionais ou taxas por danos.
+* **Cadastro e Gerenciamento de Embarcações:** Proprietários poderão criar perfis detalhados de suas embarcações, incluindo informações técnicas, fotos, disponibilidade, preços e regras de uso. A plataforma deverá oferecer ferramentas para fácil edição e gerenciamento dessas informações.
+* **Busca e Descoberta:** Locatários poderão pesquisar embarcações utilizando diversos filtros (localização, tipo, data, capacidade, preço, etc.) e visualizar resultados detalhados com informações e avaliações.
+* **Reserva e Agendamento:** Locatários poderão enviar solicitações de reserva para as embarcações desejadas, especificando datas e horários. Proprietários terão a capacidade de aprovar ou rejeitar essas solicitações. Um sistema de calendário de disponibilidade será essencial.
+* **Pagamento:** A plataforma integrará um sistema de pagamento seguro para que os locatários possam efetuar o pagamento do aluguel diretamente online. Deverá haver suporte para diferentes métodos de pagamento.
+* **Avaliação e Feedback:** Após a conclusão do aluguel, tanto proprietários quanto locatários poderão avaliar e fornecer feedback sobre a experiência, construindo um sistema de reputação dentro da plataforma.
+* **Comunicação:** Ferramentas de comunicação (mensagens diretas) entre proprietários e locatários serão necessárias para esclarecer dúvidas e alinhar detalhes do aluguel.
 
 ---
-<summary><h3>2.1 Modelo de Negócio proposto (To Be)</h3></summary>
 
-A plataforma resolverá essas questões ao estruturar um sistema de aluguel intuitivo e confiável. O usuário poderá:
+## 2.1 Modelo de Negócio Proposto (To Be)
 
-* Acessar uma lista padronizada de embarcações disponíveis.
-* Filtrar por localização, tipo, data e preço.
-* Fazer reservas diretamente na plataforma.
-* Efetuar pagamentos seguros via sistema integrado.
-* Contar com suporte e mediação em caso de problemas.
+O modelo de negócio da plataforma se baseia em facilitar a conexão direta entre proprietários e locatários de embarcações, gerando valor para ambos os lados. A plataforma atuará como um intermediário confiável, oferecendo uma infraestrutura tecnológica completa para o processo de aluguel.
+
+**Para os Proprietários:**
+
+* Maior Visibilidade
+* Gerenciamento Simplificado
+* Segurança nas Transações
+* Construção de Reputação
+
+**Para os Locatários:**
+
+* Ampla Variedade de Opções
+* Informações Detalhadas e Transparentes
+* Processo de Reserva Simplificado
+* Pagamento Seguro
+* Suporte e Mediação
+
+**Modelo de Receita:**
+
+O modelo de receita da plataforma poderá incluir:
+
+* Taxa por Reserva
+* Serviços Premium (Opcional)
+* Publicidade (Potencial)
+
+---
 
 ![image](https://github.com/user-attachments/assets/d6da0c3f-d36e-44e1-9282-c92311106062)
 
 ---
 
-<summary><h3>2.2 Diagrama de Classes de Domínio</h3></summary>
+## 2.2 Diagrama de Classes de Domínio
+---
 
 ![image](https://github.com/user-attachments/assets/c4024115-a79a-49ba-9508-70c79bc45274)
-
-
-</details>
