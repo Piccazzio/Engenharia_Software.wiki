@@ -21,3 +21,5 @@
   - [4.4 mudar nome do diagrama](https://github.com/Piccazzio/Engenharia_Software/wiki/Modelos-de-Projeto#figura-44--diagrama-de-sequ%C3%AAncia-uc004-xxx)
   - [4.5 mudar nome do diagrama](https://github.com/Piccazzio/Engenharia_Software/wiki/Modelos-de-Projeto#figura-45--diagrama-de-sequ%C3%AAncia-uc005-xxx)
   - [4.6 Diagrama de Classes de Projeto](https://github.com/Piccazzio/Engenharia_Software/wiki/Modelos-de-Projeto#figura-46--diagrama-de-classes-de-projeto)
+- [5 Modelos de Componentes](https://github.com/Piccazzio/Engenharia_Software/wiki/Modelos-de-Componentes)
+  - [5.1 Diagrama de Componentes](https://github.com/Piccazzio/Engenharia_Software/wiki/Modelos-de-Componentes#figura-51--diagrama-de-componentes)
