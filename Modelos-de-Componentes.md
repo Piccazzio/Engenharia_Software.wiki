@@ -2,7 +2,7 @@
 
 ![image](https://github.com/user-attachments/assets/0f6597f3-ada8-4d84-9323-48a6aa4f574d)
 
-# Especificação de Táticas e padrões de projeto e arquitetura para decisão de projeto
+# 5.2 Especificação de Táticas e padrões de projeto e arquitetura para decisão de projeto
 
 A arquitetura da plataforma é baseada nos princípios da arquitetura orientada a serviços (SOA) e modelo MVC, promovendo escalabilidade, reuso e separação de responsabilidades. Para assegurar os atributos de qualidade como disponibilidade, desempenho e manutenibilidade, adotamos as seguintes táticas e padrões:
 
