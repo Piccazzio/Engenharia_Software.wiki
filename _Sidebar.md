@@ -25,3 +25,4 @@
   - [4.8 Diagrama de Classes de Projeto](https://github.com/Piccazzio/Engenharia_Software/wiki/Modelos-de-Projeto#figura-48--diagrama-de-classes-de-projeto)
 - [5 Modelos de Componentes](https://github.com/Piccazzio/Engenharia_Software/wiki/Modelos-de-Componentes)
   - [5.1 Diagrama de Componentes](https://github.com/Piccazzio/Engenharia_Software/wiki/Modelos-de-Componentes#figura-51--diagrama-de-componentes)
+  - [5.2 Especificação de Táticas e padrões de projeto e arquitetura para decisão de projeto](https://github.com/Piccazzio/Engenharia_Software/wiki/Modelos-de-Componentes#figura-51--diagrama-de-componentes)
