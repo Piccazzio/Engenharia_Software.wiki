@@ -59,3 +59,5 @@
 ---
 
 # Figura 4.8 – Diagrama de Classes de Projeto
+![image](https://github.com/user-attachments/assets/40d2e3a8-a972-4d66-b5f0-79194f500f57)
+
