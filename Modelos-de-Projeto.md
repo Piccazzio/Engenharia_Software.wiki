@@ -36,13 +36,13 @@
 
 # Figura 4.5 – Diagrama de Sequência UC005 CHECK-IN
 
-![image](https://github.com/user-attachments/assets/4a5f769b-c4cc-4453-a993-7812faeb65b6)
+![image](https://github.com/user-attachments/assets/149692d0-5a56-4600-b2c1-ac366ca7bbab)
 
 ---
 
 # Figura 4.6 – Diagrama de Sequência UC006 CHECK-OUT
 
-![image](https://github.com/user-attachments/assets/cc5b7605-7283-4839-be62-2c09f0db4cf0)
+![image](https://github.com/user-attachments/assets/5444ab16-4f6d-4f27-8e3b-4855a6011c42)
 
 ---
 
@@ -50,11 +50,11 @@
 
 ### (LOCADOR)
 
-![image](https://github.com/user-attachments/assets/41bdc8b6-3335-404e-aa28-5315fa7ef87f)
+![image](https://github.com/user-attachments/assets/6de51046-645a-4694-8409-c435609efcdd)
 
 ### (LOCATÁRIO)
 
-![image](https://github.com/user-attachments/assets/54b3c696-9803-4560-900d-633170641d1f)
+![image](https://github.com/user-attachments/assets/bdbbe5cd-52c9-4b44-98dc-7421105d142d)
 
 ---
 
