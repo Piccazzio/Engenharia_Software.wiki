@@ -8,11 +8,11 @@
 
 ### (LOCATÁRIO)
 
-![image](https://github.com/user-attachments/assets/ab3f07fc-d11a-4eb4-8152-d67d63aeeadc)
+![image](https://github.com/user-attachments/assets/6f9f682e-0ff9-443f-b7bf-544084f145a0)
 
 ### (LOCADOR)
 
-![image](https://github.com/user-attachments/assets/811e40f5-64f8-4c09-b843-52c418fb8b2a)
+![image](https://github.com/user-attachments/assets/549564c1-bfa1-4986-9bb6-f43cc6c07111)
 
 ---
 
@@ -26,11 +26,11 @@
 
 ### (LOCADOR)
 
-![image](https://github.com/user-attachments/assets/6d20389c-6193-48c1-91cc-c482eeeb6c97)
+![image](https://github.com/user-attachments/assets/53d4d752-7bd5-45eb-856a-f3a5a7bcc925)
 
 ### (LOCATÁRIO)
 
-![image](https://github.com/user-attachments/assets/0726406f-7f3f-458b-87a3-a092af254bc1)
+![image](https://github.com/user-attachments/assets/f8034106-6051-46fa-8e28-5afe9f2ef0d5)
 
 ---
 
