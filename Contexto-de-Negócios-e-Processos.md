@@ -66,4 +66,4 @@ O modelo de receita da plataforma poderá incluir:
 ## 2.2 Diagrama de Classes de Domínio
 ---
 
-![image](https://github.com/user-attachments/assets/c4024115-a79a-49ba-9508-70c79bc45274)
+![image](https://github.com/user-attachments/assets/33b4c12a-6d45-4fae-9cab-66f6ba3315cd)
