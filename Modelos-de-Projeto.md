@@ -16,13 +16,19 @@
 
 ---
 
-# Figura 4.3 – Diagrama de Sequência UC003 GERENCIAR ANÚNCIO
+# Figura 4.3 – Diagrama de Sequência UC003 PUBLICAR ANÚNCIO
 
-![image](https://github.com/user-attachments/assets/f2b0d0bc-0b4d-4901-8609-7a9447d90505)
+<img width="560" alt="image" src="https://github.com/user-attachments/assets/76a9010f-b9f7-458d-befc-89fad9379825" />
 
 ---
 
-# Figura 4.4 – Diagrama de Sequência UC004 AVALIAR
+# Figura 4.4 – Diagrama de Sequência UC004 REMOVER ANÚNCIO
+
+<img width="505" alt="image" src="https://github.com/user-attachments/assets/55f867c9-f092-46dc-a601-975098531358" />
+
+---
+
+# Figura 4.5 – Diagrama de Sequência UC005 AVALIAR
 
 ### (LOCADOR)
 
@@ -34,19 +40,19 @@
 
 ---
 
-# Figura 4.5 – Diagrama de Sequência UC005 CHECK-IN
+# Figura 4.6 – Diagrama de Sequência UC006 CHECK-IN
 
 ![image](https://github.com/user-attachments/assets/149692d0-5a56-4600-b2c1-ac366ca7bbab)
 
 ---
 
-# Figura 4.6 – Diagrama de Sequência UC006 CHECK-OUT
+# Figura 4.7 – Diagrama de Sequência UC007 CHECK-OUT
 
 ![image](https://github.com/user-attachments/assets/5444ab16-4f6d-4f27-8e3b-4855a6011c42)
 
 ---
 
-# Figura 4.7 – Diagrama de Sequência UC007 CANCELAR RESERVA
+# Figura 4.8 – Diagrama de Sequência UC008 CANCELAR RESERVA
 
 ### (LOCADOR)
 
@@ -58,5 +64,5 @@
 
 ---
 
-# Figura 4.8 – Diagrama de Classes de Projeto
+# Figura 4.9 – Diagrama de Classes de Projeto
 ![image](https://github.com/user-attachments/assets/60c6749c-d32d-4c69-8f09-355633aa7251)
