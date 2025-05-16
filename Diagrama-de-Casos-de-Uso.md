@@ -2,7 +2,8 @@
 
 <summary><h3>3.1 Diagrama de Casos de Uso</h3></summary>
 
-<img width="466" alt="image" src="https://github.com/user-attachments/assets/08c83d18-d30c-46e6-bc94-e8adb9adfb90" />
+![image](https://github.com/user-attachments/assets/b5c083a0-e672-48ac-9605-7a37a9966330)
+
 <summary><h3>3.2 Especificação do Cenário de Caso de Uso</h3></summary>
 
 ### Caso de Uso AFILIAR-SE (LOCATÁRIO)
