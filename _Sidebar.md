@@ -22,7 +22,7 @@
   - [4.5 Diagrama de Sequência UC005 AVALIAR](https://github.com/Piccazzio/Engenharia_Software/wiki/Modelos-de-Projeto#figura-45--diagrama-de-sequ%C3%AAncia-uc005-avaliar)
   - [4.6 Diagrama de Sequência UC006 CHECK-IN](https://github.com/Piccazzio/Engenharia_Software/wiki/Modelos-de-Projeto#figura-46--diagrama-de-sequ%C3%AAncia-uc006-check-in)
   - [4.7 Diagrama de Sequência UC007 CHECK-OUT](https://github.com/Piccazzio/Engenharia_Software/wiki/Modelos-de-Projeto#figura-47--diagrama-de-sequ%C3%AAncia-uc007-check-out)
-  - [4.8 Diagrama de Sequência UC007 CANCELAR RESERVA](https://github.com/Piccazzio/Engenharia_Software/wiki/Modelos-de-Projeto#figura-48--diagrama-de-sequ%C3%AAncia-uc008-cancelar-reserva)
+  - [4.8 Diagrama de Sequência UC008 CANCELAR RESERVA](https://github.com/Piccazzio/Engenharia_Software/wiki/Modelos-de-Projeto#figura-48--diagrama-de-sequ%C3%AAncia-uc008-cancelar-reserva)
   - [4.9 Diagrama de Classes de Projeto](https://github.com/Piccazzio/Engenharia_Software/wiki/Modelos-de-Projeto#figura-49--diagrama-de-classes-de-projeto)
 - [5 Modelos de Componentes](https://github.com/Piccazzio/Engenharia_Software/wiki/Modelos-de-Componentes)
   - [5.1 Diagrama de Componentes](https://github.com/Piccazzio/Engenharia_Software/wiki/Modelos-de-Componentes#figura-51--diagrama-de-componentes)
