@@ -2,6 +2,8 @@
 
 ![Image](https://github.com/user-attachments/assets/6df8e7c1-70d0-4fce-ba22-f57a6d460aa6)
 
+Link para melhor visualização do diagrama: https://drive.google.com/file/d/1xR_3B8SzeEvxAAXIto-57zqRjReZLsCf/view?usp=sharing
+
 ---
 
 # Figura 4.2 – Diagrama de Sequência UC002 AFILIAR-SE
