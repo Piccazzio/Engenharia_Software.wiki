@@ -1,6 +1,6 @@
 # Figura 4.1 – Diagrama de Sequência UC001 RESERVAR
 
-![image](https://github.com/user-attachments/assets/45d43ec9-d102-4c3c-a0dd-6f71d2cab1f8)
+![Image](https://github.com/user-attachments/assets/6df8e7c1-70d0-4fce-ba22-f57a6d460aa6)
 
 ---
 
