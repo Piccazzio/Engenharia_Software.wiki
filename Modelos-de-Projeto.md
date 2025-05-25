@@ -10,7 +10,7 @@ Link para melhor visualização do diagrama: https://drive.google.com/file/d/1xR
 
 ### (LOCATÁRIO)
 
-![image](https://github.com/user-attachments/assets/6f9f682e-0ff9-443f-b7bf-544084f145a0)
+![image](https://github.com/user-attachments/assets/1beb77c3-e85f-4476-b115-54893f20ab78)
 
 ### (LOCADOR)
 
