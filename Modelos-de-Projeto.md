@@ -10,11 +10,11 @@ Link para melhor visualização do diagrama: https://drive.google.com/file/d/1xR
 
 ### (LOCATÁRIO)
 
-![image](https://github.com/user-attachments/assets/7870efcb-5351-4e24-8e7a-7b63fc929d65)
+![image](https://github.com/user-attachments/assets/db8250a6-3595-41d0-8861-d0c9d3e061e8)
 
 ### (LOCADOR)
 
-![image](https://github.com/user-attachments/assets/838fdaae-927e-4774-9a05-3955ebbf0971)
+![image](https://github.com/user-attachments/assets/cc1eafd9-d1ae-4c7b-8fac-5df77416eeaf)
 
 ---
 
