@@ -34,7 +34,7 @@ Link para melhor visualização do diagrama: https://drive.google.com/file/d/1xR
 
 ### (LOCADOR)
 
-![image](https://github.com/user-attachments/assets/2090204a-e655-446c-8b75-f38236da225e)
+![image](https://github.com/user-attachments/assets/2c1da64d-42b4-4399-a1db-7502c17d95ca)
 
 ### (LOCATÁRIO)
 
