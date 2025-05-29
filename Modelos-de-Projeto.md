@@ -10,11 +10,11 @@ Link para melhor visualização do diagrama: https://drive.google.com/file/d/1xR
 
 ### (LOCATÁRIO)
 
-![image](https://github.com/user-attachments/assets/5dcc0874-52e8-472c-8136-fcbc2b70f798)
+![image](https://github.com/user-attachments/assets/1a9b8cd1-e5c3-48e3-9527-b69ffe0f06f0)
 
 ### (LOCADOR)
 
-![image](https://github.com/user-attachments/assets/9c7ed23c-d64e-4365-8fa0-35a570443ea0)
+![image](https://github.com/user-attachments/assets/b2e4bca3-1807-4feb-9c36-08ac30074b9f)
 
 ---
 
@@ -34,11 +34,11 @@ Link para melhor visualização do diagrama: https://drive.google.com/file/d/1xR
 
 ### (LOCADOR)
 
-![image](https://github.com/user-attachments/assets/2c1da64d-42b4-4399-a1db-7502c17d95ca)
+![image](https://github.com/user-attachments/assets/1b1b83ac-7aaa-4064-8b84-f657d184699c)
 
 ### (LOCATÁRIO)
 
-![image](https://github.com/user-attachments/assets/6e35c8d5-bab2-4678-ad6c-09dd6661be6f)
+![image](https://github.com/user-attachments/assets/81f6c4fa-7d0f-435b-9966-26e55863923a)
 
 ---
 
@@ -58,11 +58,11 @@ Link para melhor visualização do diagrama: https://drive.google.com/file/d/1xR
 
 ### (LOCADOR)
 
-![image](https://github.com/user-attachments/assets/d8bcc8cb-dc2e-4252-b8d6-5e749f002580)
+![image](https://github.com/user-attachments/assets/a4ad944c-1910-4f14-8acf-44e373c33d74)
 
 ### (LOCATÁRIO)
 
-![image](https://github.com/user-attachments/assets/657a5fec-43c4-42da-83e4-c9a4f776cf74)
+![image](https://github.com/user-attachments/assets/ccfc1f59-4d94-4cb7-a1f8-12e6a5123a11)
 
 ---
 
