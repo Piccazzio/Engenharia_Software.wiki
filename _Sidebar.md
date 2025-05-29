@@ -27,3 +27,4 @@
 - [5 Modelos de Componentes](https://github.com/Piccazzio/Engenharia_Software/wiki/Modelos-de-Componentes)
   - [5.1 Diagrama de Componentes](https://github.com/Piccazzio/Engenharia_Software/wiki/Modelos-de-Componentes#figura-51--diagrama-de-componentes)
   - [5.2 Especificação de Táticas e padrões de projeto e arquitetura para decisão de projeto](https://github.com/Piccazzio/Engenharia_Software/wiki/Modelos-de-Componentes#52-especifica%C3%A7%C3%A3o-de-t%C3%A1ticas-e-padr%C3%B5es-de-projeto-e-arquitetura-para-decis%C3%A3o-de-projeto)
+- [6 Diagrama de Pacotes](https://github.com/Piccazzio/Engenharia_Software/wiki/Diagrama-de-Pacotes)
