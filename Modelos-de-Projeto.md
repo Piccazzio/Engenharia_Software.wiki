@@ -20,7 +20,7 @@ Link para melhor visualização do diagrama: https://drive.google.com/file/d/1xR
 
 # Figura 4.3 – Diagrama de Sequência UC003 PUBLICAR ANÚNCIO
 
-<img width="560" alt="image" src="https://github.com/user-attachments/assets/76a9010f-b9f7-458d-befc-89fad9379825" />
+![image](https://github.com/user-attachments/assets/5ff5a333-f4b4-4845-b4d5-9ac7ada3d152)
 
 ---
 
