@@ -26,7 +26,7 @@ Link para melhor visualização do diagrama: https://drive.google.com/file/d/1xR
 
 # Figura 4.4 – Diagrama de Sequência UC004 REMOVER ANÚNCIO
 
-<img width="505" alt="image" src="https://github.com/user-attachments/assets/55f867c9-f092-46dc-a601-975098531358" />
+![image](https://github.com/user-attachments/assets/ba308d38-d0d2-43f9-a3d1-1aa3a067dace)
 
 ---
 
