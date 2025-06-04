@@ -1,6 +1,6 @@
 # Figura 5.1 – Diagrama de Componentes
 
-![image](https://github.com/user-attachments/assets/0f6597f3-ada8-4d84-9323-48a6aa4f574d)
+![image](https://github.com/user-attachments/assets/23fa5bc2-276d-4de1-89e4-467e2c921714)
 
 # 5.2 Especificação de Táticas e padrões de projeto e arquitetura para decisão de projeto
 
