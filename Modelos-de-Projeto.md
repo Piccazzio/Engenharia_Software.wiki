@@ -50,7 +50,7 @@ Link para melhor visualização do diagrama: https://drive.google.com/file/d/1xR
 
 # Figura 4.7 – Diagrama de Sequência UC007 CHECK-OUT
 
-![image](https://github.com/user-attachments/assets/5444ab16-4f6d-4f27-8e3b-4855a6011c42)
+![image](https://github.com/user-attachments/assets/e8f6b835-9ef5-4a63-b474-0153fdcc18c2)
 
 ---
 
