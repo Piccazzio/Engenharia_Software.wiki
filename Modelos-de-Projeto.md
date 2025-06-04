@@ -44,7 +44,7 @@ Link para melhor visualização do diagrama: https://drive.google.com/file/d/1xR
 
 # Figura 4.6 – Diagrama de Sequência UC006 CHECK-IN
 
-![image](https://github.com/user-attachments/assets/149692d0-5a56-4600-b2c1-ac366ca7bbab)
+![image](https://github.com/user-attachments/assets/e4235ed2-3df0-44f4-999a-0af14f9fd72d)
 
 ---
 
